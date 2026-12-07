@@ -1,6 +1,13 @@
 # Pokédex
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![PokéAPI](https://img.shields.io/badge/PokéAPI_v2-EF5350?style=for-the-badge&logo=pokemon&logoColor=white)
+
 A responsive Pokémon catalog built with React, strict TypeScript, Vite, React Router, and the native Fetch API. It uses PokéAPI v2 for Pokémon data.
+
+🔗 **Live Demo:** [mypokedex-bbn.pages.dev](https://mypokedex-bbn.pages.dev)
 
 ## Features
 
