@@ -8,6 +8,7 @@
 A responsive Pokémon catalog built with React, strict TypeScript, Vite, React Router, and the native Fetch API. It uses PokéAPI v2 for Pokémon data.
 
 🔗 **Live Demo:** [mypokedex-bbn.pages.dev](https://mypokedex-bbn.pages.dev)
+🔗 **PokéAPI v2 Documentation:** [pokeapi.co/v2](https://pokeapi.co/v2)
 
 ## Features
 
